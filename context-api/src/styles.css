@@ -1,0 +1,16 @@
+body{
+    margin: 0;
+}
+.container{
+    height: 100vh;
+}
+
+.dark{
+    background-color: black;
+}
+.dark *{
+    color: white;
+}
+.dark button{
+    color: black;
+}
